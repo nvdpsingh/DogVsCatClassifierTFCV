@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">cv_part_2</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="app_title">Dogs vs Cats Classifier</string>
+    <string name="classify_button">Classify Camera</string>
+    <string name="upload_button">Upload Image</string>
+    <string name="result_placeholder">Tap button to classify</string>
+</resources>
